@@ -1,0 +1,13 @@
+{
+  "db_id": "customer_db",
+  "tables": [
+    {
+      "name": "customers",
+      "columns": [
+        {"name": "name", "type": "text"},
+        {"name": "age", "type": "integer"},
+        {"name": "city", "type": "text"}
+      ]
+    }
+  ]
+}

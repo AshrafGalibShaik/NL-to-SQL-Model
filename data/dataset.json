@@ -1,0 +1,27 @@
+[
+  {
+    "question": "List all customers older than 30",
+    "query": "SELECT * FROM customers WHERE age > 30;",
+    "db_id": "customer_db"
+  },
+  {
+    "question": "Show customers from New York",
+    "query": "SELECT * FROM customers WHERE city = 'New York';",
+    "db_id": "customer_db"
+  },
+  {
+    "question": "Get names of customers younger than 25",
+    "query": "SELECT name FROM customers WHERE age < 25;",
+    "db_id": "customer_db"
+  },
+  {
+    "question": "Find customers in London",
+    "query": "SELECT * FROM customers WHERE city = 'London';",
+    "db_id": "customer_db"
+  },
+  {
+    "question": "List customers aged 40 or older",
+    "query": "SELECT * FROM customers WHERE age >= 40;",
+    "db_id": "customer_db"
+  }
+]
