@@ -1,3 +1,5 @@
+<img width="1500" height="500" alt="NL to SQL" src="https://github.com/user-attachments/assets/ae393353-6a5c-455d-874d-fda0dc094414" />
+
 # NL-to-SQL Model
 
 This project implements a **Natural Language to SQL (NL-to-SQL)** model from scratch, without external APIs. It translates simple natural language queries (e.g., "List customers older than 30") into SQL queries (e.g., `SELECT * FROM customers WHERE age > 30;`) for a predefined database schema. The model is trained in Python using PyTorch and deployed for inference in C++ using `tiny-dnn`. A SQLite executor validates generated queries.
